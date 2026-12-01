@@ -39,18 +39,20 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 - Use GL Player as the **external player** for other apps
 - **Add from your phone** on TV – scan a QR code and send a link, an Xtream login, a file or an EPG from your phone
 - Several playlists at once, each with its own guide, refresh options and tags (Local / Remote / Xtream / Stalker)
+- Playlists load in the background with a progress indicator, and show their channel count
 - Auto refresh, refresh at startup, or refresh a single playlist
 - **Reset changes** per playlist – bring back removed channels, categories and original names
 
 ### ✅ Playback
 - Powered by Media3 / ExoPlayer: **HLS, DASH (MPD), MPEG-TS, MP4, MKV** and more
-- **DRM**: ClearKey (incl. multi-key) and Widevine via playlist `#KODIPROP` license tags
-- Custom **User-Agent**, Referrer and cookies per playlist or channel
-- **Hardware / software decoder**, tunneling, **Auto Frame Rate** (24/25/30/50/60 Hz)
+- **DRM**: ClearKey (incl. multi-key) and Widevine via playlist `#KODIPROP` license tags and license servers
+- Custom **User-Agent**, Referrer, Origin and cookies per playlist or channel (incl. `#EXTHTTP` headers)
+- **Hardware / software decoder**, tunneling, **Auto Frame Rate** (24/25/30/50/60 Hz) with a *Seamless only* mode
 - **Live delay / buffer** – starts close to live, with Small / Medium / Big buffer for weak connections
 - Audio track and **subtitle** selection, aspect ratio (Fit / Fill / Zoom / 16:9 / 4:3)
 - **Multiview** on TV – up to 4 channels at once
 - **Picture-in-Picture** and full **gesture controls** on phone (volume, brightness, seek, zoom)
+- Phone player in portrait: programme on top, channel ribbon at the bottom; the programme line can be turned off
 - Quality badges on the info bar: **FHD / HD / SD, frame rate (fps), Stereo / 5.1**
 
 ### ✅ Catch-up / Timeshift
@@ -63,33 +65,53 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 - **Advanced full-screen guide** on TV: channels, programmes, a days column and full details
 - Opens on the **programme airing now**; press ► to read and scroll the full description
 - Programme progress bars in the channel list
+- On the phone, **Full EPG** from a channel's programme info opens right on that channel
 - **Instant guide at startup** – the info bar shows what's on from the first second
 
 ### ✅ Channels & Categories
 - **Favourites** and favourite categories
 - **Category manager** – hide, reorder, sort and create your own categories
 - **Rename**, **remove** or **lock** channels (removed channels stay removed after refreshes)
+- **Tidy names** – `BEIN SPORTS HD` becomes `Bein Sports HD` (abbreviations like HD, UK, BBC stay as they are)
+- **Fake channels** (separator rows like `----- SPORTS -----`): mark them in red, hide them, or make them impossible to open by mistake
 - **ALL** category with every channel of a playlist
 - Separate **VOD section** for movies & series
 - **Search** channels across all playlists – and search **settings** too
 - **History** of recently watched channels
 - Channel numbers, ▲▼ zapping, number keys, BACK to the previous channel
+- Swipe left / right on the phone channel list to change category
 
 ### ✅ Made for Android TV
 - Full remote control navigation, **hold-button shortcuts** you can customise
-- **Info bar styles**: Default, Modern and a four-block bar with clock and logo
+- **CH+ / CH−** zapping and **colour buttons** (red, green, yellow, blue) for Settings, TV guide, Favourites and lock – from any screen
+- **Info bar styles**: Default, Modern and a four-block bar with clock, progress bar, scrolling titles and quality badges
 - **Themes**: Dark, Glass, Sky, Slate, Olive, Graphite, Light, Dev Favourite and a fully **Custom** theme
 - Colour settings for text, channel names, numbers, guide, progress bar and more
-- Logo shape: rectangle or **circle**
+- Logo shape: rectangle or **circle**, window shape: round or rectangle
 - **Start on boot**, start channel options and a fast cold start
 
 ### ✅ Made for Phones & Tablets
 - Clean home screen with list, grid, compact or alternating playlist views
-- Themes (Dark, Light, System, Glass, Sky, Slate, Olive, Graphite, two-tone), colour schemes and opacity settings
+- Themes (Dev Favourite, Dark, Light, System, Glass, Sky, Slate, Olive, Graphite, two-tone), colour schemes, soft opacity and border colours – **Dev Favourite** follows your phone's light / dark mode
+- **Add button styles**: round, soft square, a card in the list, the centre of the bottom bar or the top bar – hold it to open the menu
+- **Add window styles**: list, tiles, cards with a hint, a centred window or one big choice
+- Side menu on the left or the right
 - **Chromecast** support *(Google Play version)*
 - Play **local video files**
 - Tools: playlist editor, checker and more
 - Settings search
+
+### ✅ Profiles
+- Each person gets their **own playlists, TV guides, favourites and settings**
+- Create a profile from scratch or **copy** everything – or only playlists, guides, favourites or settings – from another one
+- **Lock a profile with a 4-digit PIN**
+- **"Who's watching?"** at start (can be turned off), on phone and TV
+
+### ✅ Sync Between Your Devices
+- Keep your phones and TV boxes in step **on the same Wi-Fi** – no account, no cloud
+- **Pair** devices once by confirming the same code on both screens
+- Sync **playlists, TV guides and favourites** – with *Sync now* or **Auto sync** when something is added or removed
+- Scan for devices when you want, or automatically; each device keeps its own look, player and remote settings
 
 ### ✅ Parental Control
 - PIN protection for **locked channels and whole categories**
@@ -130,7 +152,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appsto
 
 ## 🔎 Keywords
 
-IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control.
+IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists.
 
 ---
 
