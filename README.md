@@ -33,100 +33,78 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 
 ## 🔥 Key Features
 
-### ✅ Playlists & Sources
-- **M3U / M3U8** playlists – from a link or a file on your device
-- **JSON** playlists
-- **Xtream Codes** – server, username and password (categories, logos, catch-up and account info)
-- **STB / MAG portals** – portal URL + MAC address (advanced: serial number, device IDs, model)
-- **Open with GL Player** – open M3U files and stream links straight from your file manager or browser
-- Use GL Player as the **external player** for other apps
-- **Add from your phone** on TV – scan a QR code and send a link, an Xtream login, a file or an EPG from your phone
-- Several playlists at once, each with its own guide, refresh options and tags (Local / Remote / Xtream / Stalker)
-- Playlists load in the background with a progress indicator, and show their channel count
-- Auto refresh, refresh at startup, or refresh a single playlist
-- **Reset changes** per playlist – bring back removed channels, categories and original names
+### ✅ IPTV & Network Stream Player
+- 📡 Playlist formats: `M3U`, `M3U8`, `JSON`, `Xtream Codes` and `STB / MAG portals`
+- 🌐 Streaming: `HLS`, `DASH (MPD)`, `MPEG-TS` and progressive `MP4` / `MKV`
+- 📺 Live TV, movies & series (VOD) and **Catch-up / Timeshift**
+- 🔗 **Open with GL Player** – M3U files and stream links straight from your file manager or browser
+- 🧩 Use GL Player as the **external player** for other apps
 
-### ✅ Playback
-- Powered by Media3 / ExoPlayer: **HLS, DASH (MPD), MPEG-TS, MP4, MKV** and more
-- **DRM**: ClearKey (incl. multi-key) and Widevine via playlist `#KODIPROP` license tags and license servers
-- Custom **User-Agent**, Referrer, Origin and cookies per playlist or channel (incl. `#EXTHTTP` headers)
-- **Hardware / software decoder**, tunneling, **Auto Frame Rate** (24/25/30/50/60 Hz) with a *Seamless only* mode
-- **Live delay / buffer** – starts close to live, with Small / Medium / Big buffer for weak connections
-- Audio track and **subtitle** selection, aspect ratio (Fit / Fill / Zoom / 16:9 / 4:3)
-- **Multiview** on TV – up to 4 channels at once
-- **Picture-in-Picture** and full **gesture controls** on phone (volume, brightness, seek, zoom)
-- Phone player in portrait: programme on top, channel ribbon at the bottom; the programme line can be turned off
-- Quality badges on the info bar: **FHD / HD / SD, frame rate (fps), Stereo / 5.1**
+### ✅ Full DRM Support for Secure Streaming
+- 🔐 **Widevine DRM** (Google) – industry-standard content protection
+- 🔐 **ClearKey DRM** – flexible protection with **multi-key** support
+- 🔐 **PlayReady DRM** (Microsoft) – for licensed content on Android TV*
+- 🔑 Licence servers and keys from playlist `#KODIPROP` tags
 
-### ✅ Catch-up / Timeshift
-- Replay past programmes straight from the TV guide (marked ⟲)
-- Works with **Xtream Codes** archives (automatic), **Flussonic** servers and **M3U catch-up tags** (`catchup`, `catchup-days`, `catchup-source` with `{utc}` / `{utcend}`)
+<sub>* PlayReady needs a device with Microsoft PlayReady support (many Android TVs and boxes).</sub>
+
+### ✅ Broad Format & Codec Compatibility
+- 🎬 Video: `MP4`, `MKV`, `WEBM`, `MOV`, `TS`, `FLV`, `AVI`, `3GP`, `M3U8`, `MPD`
+- 🎵 Audio: `AAC`, `MP3`, `OGG`, `FLAC`, `WAV`
+- 🔊 Extra audio decoders: `AC-3`, `E-AC-3`, `DTS`, `MP2`
+- 🎞️ Codecs: `H.264`, `H.265 (HEVC)`, `VP9`, `AV1` *(depending on your device)*
+
+### ✅ Adaptive Playback & Optimized Streaming
+- 🌐 **Adaptive Bitrate (ABR)** – quality follows your network speed
+- ⏱️ **Live delay / buffer** – starts close to live, with Small / Medium / Big buffer for weak connections
+- ⚙️ **Hardware / software decoder**, tunneling and **Auto Frame Rate** (24/25/30/50/60 Hz)
+- 🏷️ Quality badges: **FHD / HD / SD, fps, Stereo / 5.1**
+- 🧾 Custom **User-Agent**, Referrer, Origin and cookies per playlist or channel
 
 ### ✅ TV Guide (EPG)
-- **XMLTV** guides (`.xml` / `.xml.gz`) – from the playlist itself, Xtream, or any link or file you add
-- Several guide sources per playlist, with update interval, **time offset** and days to keep
-- **Advanced full-screen guide** on TV: channels, programmes, a days column and full details
-- Opens on the **programme airing now**; press ► to read and scroll the full description
-- Programme progress bars in the channel list
-- On the phone, **Full EPG** from a channel's programme info opens right on that channel
-- **Instant guide at startup** – the info bar shows what's on from the first second
+- 🗓️ **XMLTV** guides (`.xml` / `.xml.gz`) – from the playlist, Xtream, or any link or file
+- 🧭 **Full-screen guide** on TV with playlists, categories, channels and days
+- ⟲ Replay past programmes from the guide (Xtream, Flussonic and M3U catch-up tags)
+- ⏰ Several sources per playlist, time offset, update interval and **instant guide at startup**
 
-### ✅ Channels & Categories
-- **Favourites** and favourite categories
-- **Category manager** – hide, reorder, sort and create your own categories
-- **Rename**, **remove** or **lock** channels (removed channels stay removed after refreshes)
-- **Tidy names** – `BEIN SPORTS HD` becomes `Bein Sports HD` (abbreviations like HD, UK, BBC stay as they are)
-- **Fake channels** (separator rows like `----- SPORTS -----`): mark them in red, hide them, or make them impossible to open by mistake
-- **ALL** category with every channel of a playlist
-- Separate **VOD section** for movies & series
-- **Search** channels across all playlists – and search **settings** too
-- **History** of recently watched channels
-- Channel numbers, ▲▼ zapping, number keys, BACK to the previous channel
-- Swipe left / right on the phone channel list to change category
+### ✅ Playlist & Channel Management
+- ⭐ **Favourites** and favourite categories
+- 🗂️ **Category manager** – hide, reorder, sort and create your own categories
+- ✏️ **Rename**, remove or lock channels – changes stay after refreshes
+- 🔤 **Tidy names** – `SPORTS ONE HD` becomes `Sports One HD` (`HD`, `UK`, `FHD` stay as they are)
+- 🚩 **Fake channels** (separator rows) – mark them in red or hide them
+- 🔍 **Search** channels across all playlists, and search settings too
+- 🔄 Auto refresh, refresh at startup, or refresh one playlist
+- 🧱 List, grid, compact or alternating views
 
 ### ✅ Made for Android TV
-- Full remote control navigation, **hold-button shortcuts** you can customise
-- **CH+ / CH−** zapping and **colour buttons** (red, green, yellow, blue) for Settings, TV guide, Favourites and lock – from any screen
-- **Info bar styles**: Default, Modern and a four-block bar with clock, progress bar, scrolling titles and quality badges
-- **Themes**: Dark, Glass, Sky, Slate, Olive, Graphite, Light, Dev Favourite and a fully **Custom** theme
-- Colour settings for text, channel names, numbers, guide, progress bar and more
-- Logo shape: rectangle or **circle**, window shape: round or rectangle
-- **Start on boot**, start channel options and a fast cold start
+- 🎮 Full **remote control** navigation with customisable **hold-button shortcuts**
+- 🔴🟢🟡🔵 **Colour buttons** and **CH+ / CH−** zapping from any screen
+- 🖥️ **Multiview** – up to 4 channels at once
+- 🎨 **Info bar styles** and **themes**: Dark, Glass, Sky, Slate, Olive, Graphite, Light, Dev Favourite and Custom
+- 📲 **Add from your phone** – scan a QR code and send a playlist, login, file or EPG
+- 🚀 **Start on boot** and a fast cold start
 
-### ✅ Made for Phones & Tablets
-- Clean home screen with list, grid, compact or alternating playlist views
-- Themes (Dev Favourite, Dark, Light, System, Glass, Sky, Slate, Olive, Graphite, two-tone), colour schemes, soft opacity and border colours – **Dev Favourite** follows your phone's light / dark mode
-- **Add button styles**: round, soft square, a card in the list, the centre of the bottom bar or the top bar – hold it to open the menu
-- **Add window styles**: list, tiles, cards with a hint, a centred window or one big choice
-- Side menu on the left or the right
-- **Chromecast** support *(Google Play version)*
-- Play **local video files**
-- Tools: playlist editor, checker and more
-- Settings search
+### ✅ Premium Phone Features
+- 🖐️ Full **gesture controls** (volume, brightness, seek, zoom)
+- 🪟 **Picture-in-Picture (PiP)**
+- 📡 **Chromecast** support *(Google Play version)*
+- 📁 Play **local video files**
+- 🛠️ Built-in **tools**: playlist editor, checker and more
+- 🎨 Themes, colour schemes and layout styles
 
-### ✅ Profiles
-- Each person gets their **own playlists, TV guides, favourites and settings**
-- Create a profile from scratch or **copy** everything – or only playlists, guides, favourites or settings – from another one
-- **Lock a profile with a 4-digit PIN**
-- **"Who's watching?"** at start (can be turned off), on phone and TV
+### ✅ Profiles & Sync
+- 👤 **Profiles** – own playlists, guides, favourites and settings for each person
+- 🔒 Lock a profile with a **4-digit PIN** · **"Who's watching?"** at start
+- 🔁 **Sync between devices** on the same Wi-Fi – playlists, guides and favourites, no account or cloud
+- 🤝 **Pair** once by confirming the same code on both screens
 
-### ✅ Sync Between Your Devices
-- Keep your phones and TV boxes in step **on the same Wi-Fi** – no account, no cloud
-- **Pair** devices once by confirming the same code on both screens
-- Sync **playlists, TV guides and favourites** – with *Sync now* or **Auto sync** when something is added or removed
-- Scan for devices when you want, or automatically; each device keeps its own look, player and remote settings
+### ✅ Parental Control, Backup & Languages
+- 🔐 PIN lock for **channels and whole categories**
+- 💾 **Backup & Restore** – full, or **playlists & EPG only**; with a file or your phone (QR code)
+- 🌍 **17 languages**
 
-### ✅ Parental Control
-- PIN protection for **locked channels and whole categories**
-
-### ✅ Backup & Restore
-- Full backup or **playlists & EPG only**
-- Save to a file, or **backup / restore with your phone** by scanning a QR code on the TV
-
-### ✅ 17 Languages
-English, Albanian, Arabic, Chinese, French, German, Hindi, Indonesian, Italian, Japanese, Portuguese (PT & BR), Russian, Spanish, Turkish, Ukrainian and Vietnamese.
-
-### ✅ 100% Free
+### ✅ 100% Free with No Limits
 - ✅ No subscriptions or in-app purchases
 - ✅ No ads
 - ✅ No account needed
