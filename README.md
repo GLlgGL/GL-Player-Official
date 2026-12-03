@@ -5,6 +5,9 @@
   <img alt="Android TV" src="https://img.shields.io/badge/Android%20TV-supported-black?logo=androidtv&logoColor=white"/>
   <img alt="17 languages" src="https://img.shields.io/badge/languages-17-black"/>
   <img alt="Free" src="https://img.shields.io/badge/price-free-black"/>
+  <img alt="No ads" src="https://img.shields.io/badge/ads-none-black"/>
+  <img alt="No account" src="https://img.shields.io/badge/account-not%20needed-black"/>
+  <img alt="No tracking" src="https://img.shields.io/badge/tracking-none-black"/>
 </p>
 
 <p align="center">
@@ -125,6 +128,9 @@ English, Albanian, Arabic, Chinese, French, German, Hindi, Indonesian, Italian, 
 
 ### ✅ 100% Free
 - ✅ No subscriptions or in-app purchases
+- ✅ No ads
+- ✅ No account needed
+- ✅ No tracking
 
 ---
 
@@ -162,3 +168,4 @@ Developer: **Gabriel Lami**
 📧 [lamigab92@gmail.com](mailto:lamigab92@gmail.com)
 
 Feedback, bug reports and feature ideas are always welcome. If you like GL Player, a review on the store helps a lot. 🙏
+````
