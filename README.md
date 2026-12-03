@@ -93,6 +93,12 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 - 🛠️ Built-in **tools**: playlist editor, checker and more
 - 🎨 Themes, colour schemes and layout styles
 
+### ✅ Media Servers (DLNA / UPnP)
+- Find the **DLNA / UPnP media servers** on your home network – a NAS, a PC, a router or MiniDLNA, Plex, Synology…
+- **Browse their folders** and play their movies and videos (MP4, MKV and more) in the GL Player player
+- On the phone in the **VOD tab**, on TV in **VOD** with a DLNA tag – right next to your playlists
+- Its own settings page, off until you turn it on
+
 ### ✅ Profiles & Sync
 - 👤 **Profiles** – own playlists, guides, favourites and settings for each person
 - 🔒 Lock a profile with a **4-digit PIN** · **"Who's watching?"** at start
@@ -136,7 +142,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appsto
 
 ## 🔎 Keywords
 
-IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists.
+IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA.
 
 ---
 
