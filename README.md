@@ -43,7 +43,7 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 ### ✅ Full DRM Support for Secure Streaming
 - 🔐 **Widevine DRM** (Google) – industry-standard content protection
 - 🔐 **ClearKey DRM** – flexible protection with **multi-key** support
-- 🔐 **PlayReady DRM** (Microsoft) – for licensed content on Android TV*
+- 🔐 **PlayReady DRM** (Microsoft) – for licensed content on Android TV
 - 🔑 Licence servers and keys from playlist `#KODIPROP` tags
 
 <sub>* PlayReady needs a device with Microsoft PlayReady support (many Android TVs and boxes).</sub>
