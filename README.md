@@ -141,7 +141,7 @@ English, Albanian, Arabic, Chinese, French, German, Hindi, Indonesian, Italian, 
 Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appstore** (Fire OS) and **Huawei AppGallery**.
 
 <p align="center">
-  <a href="[PLAY_STORE_LINK](https://play.google.com/store/apps/details?id=com.gl.glplayer)"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
   <br/>
   <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-appstore.svg"/></a>
   <br/>
