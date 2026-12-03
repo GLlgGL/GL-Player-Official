@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="[PLAY_S](https://play.google.com/store/apps/details?id=com.gl.glplayer)"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
   <br/>
   <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-appstore.svg"/></a>
   <br/>
