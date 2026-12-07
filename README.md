@@ -84,6 +84,20 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 - 🎨 **Info bar styles** and **themes**: Dark, Glass, Sky, Slate, Olive, Graphite, Light, Dev Favourite and Custom
 - 📲 **Add from your phone** – scan a QR code and send a playlist, login, file or EPG
 - 🚀 **Start on boot** and a fast cold start
+- 🃏 **Cards** or **Classic** channel list – logos, what's on now, an EPG badge and optional channel numbers
+- 📊 Playlist cards show **channels · categories** and the **days left on your Xtream subscription**
+- 🙈 **Hide channels** you never watch (and bring them back any time from *Hidden channels*)
+- 📝 Hold OK on a channel to see the **full programme description** in a box beside the list
+- 🔎 Search **channels, VOD or settings**
+- 🎨 Menus and cards in your theme's colour – or pick your own
+
+### ✅ Recording & Reminders
+- ⏺️ **Record live TV** – the channel you're watching, from the channel menu, or with the **red button**
+- 🗓️ **Schedule recordings** from the TV guide – they start and stop on their own
+- ⏰ **Reminders** before a programme starts, with a jump straight to the channel
+- 😴 Can **wake the box from sleep** for a recording or reminder *(on supported devices)*
+- 💾 Saved as **MP4** (HLS and fMP4 streams with separate audio are joined into one file) or **TS**, in a folder you choose
+- 📂 **Recordings list** to play, rename or delete – a red **● REC** shows on the info bar while recording
 
 ### ✅ Premium Phone Features
 - 🖐️ Full **gesture controls** (volume, brightness, seek, zoom)
@@ -142,7 +156,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appsto
 
 ## 🔎 Keywords
 
-IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA.
+IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA, IPTV Recorder, PVR, Record Live TV, TV Reminders.
 
 ---
 
