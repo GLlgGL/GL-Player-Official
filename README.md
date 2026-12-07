@@ -108,10 +108,10 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 - 🎨 Themes, colour schemes and layout styles
 
 ### ✅ Media Servers (DLNA / UPnP)
-- Find the **DLNA / UPnP media servers** on your home network – a NAS, a PC, a router or MiniDLNA, Plex, Synology…
-- **Browse their folders** and play their movies and videos (MP4, MKV and more) in the GL Player player
-- On the phone in the **VOD tab**, on TV in **VOD** with a DLNA tag – right next to your playlists
-- Its own settings page, off until you turn it on
+- 🔍 Find the **DLNA / UPnP media servers** on your home network – a NAS, a PC, a router or MiniDLNA, Plex, Synology…
+- 📂 **Browse their folders** and play their movies and videos (MP4, MKV and more) in the GL Player player
+- 📺 On the phone in the **VOD tab**, on TV in **VOD** with a DLNA tag – right next to your playlists
+- ⚙️ Its own settings page, off until you turn it on
 
 ### ✅ Profiles & Sync
 - 👤 **Profiles** – own playlists, guides, favourites and settings for each person
