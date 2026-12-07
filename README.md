@@ -81,7 +81,7 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🎮 Full **remote control** navigation with customisable **hold-button shortcuts**
 - 🔴🟢🟡🔵 **Colour buttons** and **CH+ / CH−** zapping from any screen
 - 🖥️ **Multiview** – up to 4 channels at once
-- 🎨 **Info bar styles** and **themes**: Dark, Glass, Sky, Slate, Olive, Graphite, Light, Dev Favourite and Custom
+- 🎨 **Info bar styles** and **themes**: Dark, Glass, Sky, Slate, Olive, Graphite, Light, Dev Favourite, **GL Red** (new default) and Custom
 - 📲 **Add from your phone** – scan a QR code and send a playlist, login, file or EPG
 - 🚀 **Start on boot** and a fast cold start
 - 🃏 **Cards** or **Classic** channel list – logos, what's on now, an EPG badge and optional channel numbers
@@ -90,6 +90,8 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 📝 Hold OK on a channel to see the **full programme description** in a box beside the list
 - 🔎 Search **channels, VOD or settings**
 - 🎨 Menus and cards in your theme's colour – or pick your own
+- 🔴 A curved red line marks the selected row in lists and menus
+- ⚡ **Adding or deleting a playlist** touches only that playlist and its guide – nothing else reloads
 
 ### ✅ Recording & Reminders
 - ⏺️ **Record live TV** – the channel you're watching, from the channel menu, or with the **red button**
@@ -97,6 +99,7 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - ⏰ **Reminders** before a programme starts, with a jump straight to the channel
 - 😴 Can **wake the box from sleep** for a recording or reminder *(on supported devices)*
 - 💾 Saved as **MP4** (HLS and fMP4 streams with separate audio are joined into one file) or **TS**, in a folder you choose
+- 🗂️ Settings ▸ Other has its own **Recording**, **Reminders** and **DLNA** pages
 - 📂 **Recordings list** to play, rename or delete – a red **● REC** shows on the info bar while recording
 
 ### ✅ Premium Phone Features
