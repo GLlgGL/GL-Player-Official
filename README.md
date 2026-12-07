@@ -1,4 +1,4 @@
-# 📺 GL Player – IPTV Player for Phone & Android TV
+# 📺 GL Video & IPTV Player – for Phone & Android TV
 
 <p align="center">
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-black?logo=android&logoColor=white"/>
@@ -19,15 +19,15 @@
 </p>
 
 > [!NOTE]
-> GL Player is a **player only**. It does not include, sell or link to any channels or content. You add your own playlists from your own provider.
+> GL Video & IPTV Player is a **player only**. It does not include, sell or link to any channels or content. You add your own playlists from your own provider.
 
-**GL Player** is a free IPTV player for **Android phones, tablets and Android TV / Google TV / Fire OS devices**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
+**GL Video & IPTV Player** is a free IPTV player for **Android phones, tablets and Android TV / Google TV / Fire OS devices**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
 
 ---
 
 ## 🚀 Overview
 
-GL Player brings live TV, movies & series, the TV guide and all your settings into one clean app. It opens instantly on your last channel, shows what's on right away, and works the same on a phone in your hand or a box under your TV.
+GL Video & IPTV Player brings live TV, movies & series, the TV guide and all your settings into one clean app. It opens instantly on your last channel, shows what's on right away, and works the same on a phone in your hand or a box under your TV.
 
 ---
 
@@ -37,8 +37,8 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 - 📡 Playlist formats: `M3U`, `M3U8`, `JSON`, `Xtream Codes` and `STB / MAG portals`
 - 🌐 Streaming: `HLS`, `DASH (MPD)`, `MPEG-TS` and progressive `MP4` / `MKV`
 - 📺 Live TV, movies & series (VOD) and **Catch-up / Timeshift**
-- 🔗 **Open with GL Player** – M3U files and stream links straight from your file manager or browser
-- 🧩 Use GL Player as the **external player** for other apps
+- 🔗 **Open with GL Video & IPTV Player** – M3U files and stream links straight from your file manager or browser
+- 🧩 Use GL Video & IPTV Player as the **external player** for other apps
 
 ### ✅ Full DRM Support for Secure Streaming
 - 🔐 **Widevine DRM** (Google) – industry-standard content protection
@@ -109,7 +109,7 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 
 ### ✅ Media Servers (DLNA / UPnP)
 - 🔍 Find the **DLNA / UPnP media servers** on your home network – a NAS, a PC, a router or MiniDLNA, Plex, Synology…
-- 📂 **Browse their folders** and play their movies and videos (MP4, MKV and more) in the GL Player player
+- 📂 **Browse their folders** and play their movies and videos (MP4, MKV and more) in GL Video & IPTV Player
 - 📺 On the phone in the **VOD tab**, on TV in **VOD** with a DLNA tag – right next to your playlists
 - ⚙️ Its own settings page, off until you turn it on
 
@@ -134,8 +134,8 @@ GL Player brings live TV, movies & series, the TV guide and all your settings in
 
 ## ⚠️ Important Notes
 
-- 🚫 **GL Player does not include any channels, playlists or content.** You must add your own playlist from a provider you are entitled to use.
-- 💡 GL Player is a media player only and is not affiliated with any IPTV provider or broadcaster.
+- 🚫 **GL Video & IPTV Player does not include any channels, playlists or content.** You must add your own playlist from a provider you are entitled to use.
+- 💡 GL Video & IPTV Player is a media player only and is not affiliated with any IPTV provider or broadcaster.
 - 🔒 Your playlist logins are stored only on your device and are sent only to your own provider.
 
 ---
@@ -165,5 +165,5 @@ IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stal
 Developer: **Gabriel Lami**
 📧 [lamigab92@gmail.com](mailto:lamigab92@gmail.com)
 
-Feedback, bug reports and feature ideas are always welcome. If you like GL Player, a review on the store helps a lot. 🙏
+Feedback, bug reports and feature ideas are always welcome. If you like GL Video & IPTV Player, a review on the store helps a lot. 🙏
 ````
