@@ -92,6 +92,12 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🎨 Menus and cards in your theme's colour – or pick your own
 - 🔴 A curved red line marks the selected row in lists and menus
 - ⚡ **Adding or deleting a playlist** touches only that playlist and its guide – nothing else reloads
+- 🧱 **Tiles info bar** (new default) – channel, now / next with progress and the clock in three boxes
+- ◀️ **Split channel window** – channels first, press ◄ again for playlists and categories side by side
+- 🗓️ **Today's guide beside the channels** – press ► on any event for its description
+- 🔘 **Quick icons** on the left with colour-button dots, in **round** or **rounded square** shape
+- ✋ A small **hold hint** on the selected row (optional) – hold OK for its options
+- 🔐 **Lock a single category** and **sort channels** A–Z / Z–A right from the list
 
 ### ✅ Recording & Reminders
 - ⏺️ **Record live TV** – the channel you're watching, from the channel menu, or with the **red button**
