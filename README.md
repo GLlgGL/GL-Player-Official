@@ -78,6 +78,8 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🧱 List, grid, compact or alternating views
 
 ### ✅ Made for Android TV
+- 😴 **Sleep timer** – close the app after 30, 60, 90 or 120 minutes
+- 🎞️ Movie bar with a **CC** button; ◄ ► seek while the bar is hidden; hold ▲ ▼ to run through the info bar
 - 🎮 Full **remote control** navigation with customisable **hold-button shortcuts**
 - 🔴🟢🟡🔵 **Colour buttons** and **CH+ / CH−** zapping from any screen
 - 🖥️ **Multiview** – up to 4 channels at once
@@ -107,6 +109,7 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 💾 Saved as **MP4** (HLS and fMP4 streams with separate audio are joined into one file) or **TS**, in a folder you choose
 - 🗂️ Settings ▸ Other has its own **Recording**, **Reminders** and **DLNA** pages
 - 📂 **Recordings list** to play, rename or delete – a red **● REC** shows on the info bar while recording
+- 🌐 Save recordings to a **network folder** (WebDAV or SMB / NAS)
 
 ### ✅ Premium Phone Features
 - 🖐️ Full **gesture controls** (volume, brightness, seek, zoom)
@@ -115,6 +118,16 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 📁 Play **local video files**
 - 🛠️ Built-in **tools**: playlist editor, checker and more
 - 🎨 Themes, colour schemes and layout styles
+
+### ✅ Movies & Series (VOD Home)
+- 🎬 **Poster home** for movies and series: Continue watching, Library, Trending and Popular *(your own TMDB key)*, add-on catalogs and your playlists' and servers' libraries
+- 📄 **Details page** with backdrop, plot, ratings *(IMDb, Rotten Tomatoes, Metacritic with an MDBList key)*, actors, seasons and episodes
+- 🧩 **Add-ons** from any manifest link (or sent from your phone with a QR code) for catalogs, sources and subtitles – none installed by default
+- 🔎 **Sources window** with every playable source; hold **Play** to pick another one
+- ⏯️ **Continue watching** resumes where you left off – if the saved link stopped working, the sources open by themselves
+- 🗄️ **Jellyfin and Emby** servers (Quick Connect) next to DLNA, with their libraries and resume points
+- 💬 **Subtitles window** with language chips, built-in tracks first, add-on subtitles, delay and style – no video reload
+- 🗂️ Show, hide and sort every **catalog row**; optional **Start on VOD**
 
 ### ✅ Media Servers (DLNA / UPnP)
 - 🔍 Find the **DLNA / UPnP media servers** on your home network – a NAS, a PC, a router or MiniDLNA, Plex, Synology…
@@ -127,10 +140,11 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🔒 Lock a profile with a **4-digit PIN** · **"Who's watching?"** at start
 - 🔁 **Sync between devices** on the same Wi-Fi – playlists, guides and favourites, no account or cloud
 - 🤝 **Pair** once by confirming the same code on both screens
+- 🧩 Also syncs **add-ons, media servers and VOD catalogs** (shown, hidden, order)
 
 ### ✅ Parental Control, Backup & Languages
 - 🔐 PIN lock for **channels and whole categories**
-- 💾 **Backup & Restore** – full, or **playlists & EPG only**; with a file or your phone (QR code)
+- 💾 **Backup & Restore** – full (now with add-ons, catalogs, servers, library and resume points), **playlists & EPG only**, or **add-ons, catalogs & VOD only**; with a file or your phone (QR code)
 - 🌍 **17 languages**
 
 ### ✅ 100% Free with No Limits
