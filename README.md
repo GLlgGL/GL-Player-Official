@@ -105,7 +105,7 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - ⏺️ **Record live TV** – the channel you're watching, from the channel menu, or with the **red button**
 - 🗓️ **Schedule recordings** from the TV guide – they start and stop on their own
 - ⏰ **Reminders** before a programme starts, with a jump straight to the channel
-- 😴 Can **wake the box from sleep** for a recording or reminder *(on supported devices)*
+- 😴 Can **wake the box from sleep** for a reminder *(on supported devices)*; keep the box on and GL Player open while recording
 - 💾 Saved as **MP4** (HLS and fMP4 streams with separate audio are joined into one file) or **TS**, in a folder you choose
 - 🗂️ Settings ▸ Other has its own **Recording**, **Reminders** and **DLNA** pages
 - 📂 **Recordings list** to play, rename or delete – a red **● REC** shows on the info bar while recording
