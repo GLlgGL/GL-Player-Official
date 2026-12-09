@@ -120,9 +120,10 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🎨 Themes, colour schemes and layout styles
 
 ### ✅ Movies & Series (VOD Home)
-- 🎬 **Poster home** for movies and series: Continue watching, Library, Trending and Popular *(your own TMDB key)*, add-on catalogs and your playlists' and servers' libraries
-- 📄 **Details page** with backdrop, plot, ratings *(IMDb, Rotten Tomatoes, Metacritic with an MDBList key)*, actors, seasons and episodes
-- 🧩 **Add-ons** from any manifest link (or sent from your phone with a QR code) for catalogs, sources and subtitles – none installed by default
+- 🎬 **Poster home** for movies and series: Continue watching, Library, **Latest releases**, Trending and Popular *(your own TMDB key)* – a movie row then a series row, with badges – then add-on catalogs, then your playlists' and servers' libraries; follows your background theme on the phone
+- 📄 **Details page** with backdrop, plot, coloured ratings *(IMDb, Rotten Tomatoes, Metacritic, Letterboxd with an MDBList key)*, actors, and a **⋯** button for *Watched* and *Library*
+- 📺 **Series page** with seasons, episode cards and show details – **Play S3E1** starts the latest season
+- 🧩 **Add-ons** from any manifest link (or sent from your phone with a QR code) for catalogs, sources and subtitles – none installed by default; hold an add-on to move it; the sources window lists only add-ons that found something
 - 🔎 **Sources window** with every playable source; hold **Play** to pick another one
 - ⏯️ **Continue watching** resumes where you left off – if the saved link stopped working, the sources open by themselves
 - 🗄️ **Jellyfin and Emby** servers (Quick Connect) next to DLNA, with their libraries and resume points
@@ -182,6 +183,10 @@ Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appsto
 IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA, IPTV Recorder, PVR, Record Live TV, TV Reminders.
 
 ---
+
+> 🎞️ Posters and movie / series information come from [TMDB](https://www.themoviedb.org) (with your own free key). This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+> ⭐ Ratings come from [MDBList](https://mdblist.com) (with your own free key). IMDb, Rotten Tomatoes, Metacritic and Letterboxd are trademarks of their owners; GL Player is not affiliated with them.
 
 ## 📫 Contact
 
