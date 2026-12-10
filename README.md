@@ -120,6 +120,7 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🎨 Themes, colour schemes and layout styles
 
 ### ✅ Movies & Series (VOD Home)
+- 🚀 **First start**: pick your language, then Live TV or Movies & Series – the app opens there every time after
 - 🎬 **Poster home** for movies and series: Continue watching, Library, **Latest releases**, Trending and Popular *(your own TMDB key)* – a movie row then a series row, with badges – then add-on catalogs, then your playlists' and servers' libraries; follows your background theme on the phone
 - 📄 **Details page** with backdrop, plot, coloured ratings *(IMDb, Rotten Tomatoes, Metacritic, Letterboxd with an MDBList key)*, actors, and a **⋯** button for *Watched* and *Library*
 - 📺 **Series page** with seasons, episode cards and show details – **Play S3E1** starts the latest season
