@@ -117,7 +117,10 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 📡 **Chromecast** support *(Google Play version)*
 - 📁 Play **local video files**
 - 🛠️ Built-in **tools**: playlist editor, checker and more
-- 🎨 Themes, colour schemes and layout styles
+- 🎨 Themes, colour schemes and layout styles – switches, chips and buttons in your scheme colour
+- 🔀 **One bottom bar** for both homes with a **TV | VOD** switch – four layouts to choose from
+- 👤 Hold your profile to **switch profile** in one tap
+- 🗂️ Settings as framed **Cards** or **Classic**
 
 ### ✅ Movies & Series (VOD Home)
 - 🚀 **First start**: pick your language, then Live TV or Movies & Series – the app opens there every time after
@@ -130,11 +133,14 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🗄️ **Jellyfin and Emby** servers (Quick Connect) next to DLNA, with their libraries and resume points
 - 💬 **Subtitles window** with language chips, built-in tracks first, add-on subtitles, delay and style – no video reload
 - 🗂️ Show, hide and sort every **catalog row**; optional **Start on VOD**
+- 🧭 **Discover** on phone and TV: browse Movies, Series or TV by source and genre, and search
+- 📊 **Continue watching** with a progress bar and the time left; **Library** rows for Movies, Series and TV
+- 🔙 Back from a movie or channel, the home opens right where you were
 
 ### ✅ Media Servers (DLNA / UPnP)
 - 🔍 Find the **DLNA / UPnP media servers** on your home network – a NAS, a PC, a router or MiniDLNA, Plex, Synology…
 - 📂 **Browse their folders** and play their movies and videos (MP4, MKV and more) in GL Video & IPTV Player
-- 📺 On the phone in the **VOD tab**, on TV in **VOD** with a DLNA tag – right next to your playlists
+- 📺 Each server shows as a **folder on the VOD home**, on phone and TV – right next to your catalogs
 - ⚙️ Its own settings page, off until you turn it on
 
 ### ✅ Profiles & Sync
