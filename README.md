@@ -1,4 +1,4 @@
-# 📺 GL Video & IPTV Player – for Phone & Android TV
+# 📺 GL IPTV Player – for Phone, Tablets & Android TV
 
 <p align="center">
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-black?logo=android&logoColor=white"/>
@@ -19,15 +19,15 @@
 </p>
 
 > [!NOTE]
-> GL Video & IPTV Player is a **player only**. It does not include, sell or link to any channels or content. You add your own playlists from your own provider.
+> GL IPTV Player is a **player only**. It does not include, sell or link to any channels or content. You add your own playlists from your own provider.
 
-**GL Video & IPTV Player** is a free IPTV player for **Android phones, tablets and Android TV / Google TV / Fire OS devices**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
+**GL IPTV Player** is a free IPTV player for **Android phones, tablets and Android TV / Google TV / Fire OS devices**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
 
 ---
 
 ## 🚀 Overview
 
-GL Video & IPTV Player brings live TV, movies & series, the TV guide and all your settings into one clean app. It opens instantly on your last channel, shows what's on right away, and works the same on a phone in your hand or a box under your TV.
+GL IPTV Player brings live TV, movies & series, the TV guide and all your settings into one clean app. It opens instantly on your last channel, shows what's on right away, and works the same on a phone in your hand or a box under your TV.
 
 ---
 
@@ -180,8 +180,8 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 
 ## ⚠️ Important Notes
 
-- 🚫 **GL Video & IPTV Player does not include any channels, playlists or content.** You must add your own playlist from a provider you are entitled to use.
-- 💡 GL Video & IPTV Player is a media player only and is not affiliated with any IPTV provider or broadcaster.
+- 🚫 **GL IPTV Player does not include any channels, playlists or content.** You must add your own playlist from a provider you are entitled to use.
+- 💡 GL IPTV Player is a media player only and is not affiliated with any IPTV provider or broadcaster.
 - 🔒 Your playlist logins are stored only on your device and are sent only to your own provider.
 
 ---
