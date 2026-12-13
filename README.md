@@ -1,4 +1,4 @@
-# 📺 GL IPTV Player – for Phone, Tablets & Android TV
+<h1 align="center">📺 GL IPTV Player – for Phone, Tablets &amp; Android TV</h1>
 
 <p align="center">
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-black?logo=android&logoColor=white"/>
@@ -37,8 +37,8 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 📡 Playlist formats: `M3U`, `M3U8`, `JSON`, `Xtream Codes` and `STB / MAG portals`
 - 🌐 Streaming: `HLS`, `DASH (MPD)`, `MPEG-TS` and progressive `MP4` / `MKV`
 - 📺 Live TV, movies & series (VOD) and **Catch-up / Timeshift**
-- 🔗 **Open with GL Video & IPTV Player** – M3U files and stream links straight from your file manager or browser
-- 🧩 Use GL Video & IPTV Player as the **external player** for other apps
+- 🔗 **Open with GL IPTV Player** – M3U files and stream links straight from your file manager or browser
+- 🧩 Use GL IPTV Player as the **external player** for other apps
 
 ### ✅ Full DRM Support for Secure Streaming
 - 🔐 **Widevine DRM** (Google) – industry-standard content protection
@@ -152,7 +152,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 
 ### ✅ Media Servers (DLNA / UPnP)
 - 🔍 Find the **DLNA / UPnP media servers** on your home network – a NAS, a PC, a router or MiniDLNA, Plex, Synology…
-- 📂 **Browse their folders** and play their movies and videos (MP4, MKV and more) in GL Video & IPTV Player
+- 📂 **Browse their folders** and play their movies and videos (MP4, MKV and more) in GL IPTV Player
 - 📺 Each server shows as a **folder on the VOD home**, on phone and TV – right next to your catalogs
 - ⚙️ Its own settings page, off until you turn it on
 
@@ -215,5 +215,5 @@ IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stal
 Developer: **Gabriel Lami**
 📧 [lamigab92@gmail.com](mailto:lamigab92@gmail.com)
 
-Feedback, bug reports and feature ideas are always welcome. If you like GL Video & IPTV Player, a review on the store helps a lot. 🙏
+Feedback, bug reports and feature ideas are always welcome. If you like GL IPTV Player, a review on the store helps a lot. 🙏
 ````
