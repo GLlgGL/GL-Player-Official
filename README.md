@@ -100,6 +100,7 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🔘 **Quick icons** on the left with colour-button dots, in **round** or **rounded square** shape
 - ✋ A small **hold hint** on the selected row (optional) – hold OK for its options
 - 🔐 **Lock a single category** and **sort channels** A–Z / Z–A right from the list
+- 🪟 **Wider playlist and category windows**, and a cleaner *channel unavailable* message
 
 ### ✅ Recording & Reminders
 - ⏺️ **Record live TV** – the channel you're watching, from the channel menu, or with the **red button**
@@ -121,6 +122,11 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🔀 **One bottom bar** for both homes with a **TV | VOD** switch – four layouts to choose from
 - 👤 Hold your profile to **switch profile** in one tap
 - 🗂️ Settings as framed **Cards** or **Classic**
+- 🔴 **GL Red** theme (new default) with the Crimson colour scheme
+- 🖼️ **App icon** – dark, light or following your system setting
+- 💬 New **pop-up windows** with No / Yes buttons in your theme colour
+- 🖌️ Playlist and settings cards outlined in a darker shade of your theme colour
+- ▶️ Player seek bar in your theme colour; the channel name strip shows only on live channels
 
 ### ✅ Movies & Series (VOD Home)
 - 🚀 **First start**: pick your language, then Live TV or Movies & Series – the app opens there every time after
@@ -136,6 +142,13 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🧭 **Discover** on phone and TV: browse Movies, Series or TV by source and genre, and search
 - 📊 **Continue watching** with a progress bar and the time left; **Library** rows for Movies, Series and TV
 - 🔙 Back from a movie or channel, the home opens right where you were
+- 🌐 **Add-on pages open inside the app** – press *Install* there and the add-on is added
+- 🔎 **Discover search** looks in every add-on catalog – even catalogs hidden from the home – and shows only names that match what you typed
+- 🏷️ Discover shows **badges** for source and type (or dots and text, in Settings ▸ Appearance)
+- 📺 **Playlist series** open with their seasons and episodes; the details page keeps the latest season and episode selected
+- 🔁 From the sources window, Back returns to the details page, then to the same poster
+- 📊 Continue watching on TV shows a **progress bar** and the **time left** on each poster
+- 📝 The details page fits the plot, release date, length and country in the first view
 
 ### ✅ Media Servers (DLNA / UPnP)
 - 🔍 Find the **DLNA / UPnP media servers** on your home network – a NAS, a PC, a router or MiniDLNA, Plex, Synology…
@@ -149,6 +162,8 @@ GL Video & IPTV Player brings live TV, movies & series, the TV guide and all you
 - 🔁 **Sync between devices** on the same Wi-Fi – playlists, guides and favourites, no account or cloud
 - 🤝 **Pair** once by confirming the same code on both screens
 - 🧩 Also syncs **add-ons, media servers and VOD catalogs** (shown, hidden, order)
+- ⏯️ **Continue watching syncs** between phone and TV, add-on titles included
+- 🎬 **No sync while a movie or episode plays** – it catches up when you stop, with one *synced* message per start and no screen refresh
 
 ### ✅ Parental Control, Backup & Languages
 - 🔐 PIN lock for **channels and whole categories**
