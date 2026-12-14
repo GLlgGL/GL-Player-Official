@@ -112,7 +112,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 📂 **Recordings list** to play, rename or delete – a red **● REC** shows on the info bar while recording
 - 🌐 Save recordings to a **network folder** (WebDAV or SMB / NAS)
 
-### ✅ Premium Phone Features
+### ✅ Phone Features
 - 🖐️ Full **gesture controls** (volume, brightness, seek, zoom)
 - 🪟 **Picture-in-Picture (PiP)**
 - 📡 **Chromecast** support *(Google Play version)*
