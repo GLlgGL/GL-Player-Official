@@ -52,6 +52,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🎬 Video: `MP4`, `MKV`, `WEBM`, `MOV`, `TS`, `FLV`, `AVI`, `3GP`, `M3U8`, `MPD`
 - 🎵 Audio: `AAC`, `MP3`, `OGG`, `FLAC`, `WAV`
 - 🔊 Extra audio decoders: `AC-3`, `E-AC-3`, `DTS`, `MP2`
+- 🎧 **Audio passthrough** to your TV, soundbar or AV receiver over HDMI: `Dolby Atmos` (E-AC-3 JOC), `Dolby TrueHD`, `Dolby Digital` / `Digital Plus`, `DTS` / `DTS-HD` / `DTS:X` (when your box and receiver support it; keep the decoder on Auto or Hardware)
 - 🎞️ Codecs: `H.264`, `H.265 (HEVC)`, `VP9`, `AV1` *(depending on your device)*
 
 ### ✅ Adaptive Playback & Optimized Streaming
