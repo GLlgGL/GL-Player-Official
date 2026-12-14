@@ -137,7 +137,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🧩 **Add-ons** from any manifest link (or sent from your phone with a QR code) for catalogs, sources and subtitles – none installed by default; hold an add-on to move it; the sources window lists only add-ons that found something
 - 🔎 **Sources window** with every playable source; hold **Play** to pick another one
 - ⏯️ **Continue watching** resumes where you left off – if the saved link stopped working, the sources open by themselves
-- 🗄️ **Jellyfin and Emby** servers (Quick Connect) next to DLNA, with their libraries and resume points
+- 🗄️ **Jellyfin, Emby, Plex and Silo** servers next to DLNA, with their libraries and resume points
 - 💬 **Subtitles window** with language chips, built-in tracks first, add-on subtitles, delay and style – no video reload
 - 🗂️ Show, hide and sort every **catalog row**; optional **Start on VOD**
 - 🧭 **Discover** on phone and TV: browse Movies, Series or TV by source and genre, and search
@@ -150,6 +150,23 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🔁 From the sources window, Back returns to the details page, then to the same poster
 - 📊 Continue watching on TV shows a **progress bar** and the **time left** on each poster
 - 📝 The details page fits the plot, release date, length and country in the first view
+- ✔️ **Watched episodes** – hold an episode to tick it, played to the end it ticks itself, and the series is ticked once every episode is watched
+- 🏁 Finished movies and episodes leave **Continue watching** and get the ✓ on their posters
+- 🔔 **New episode alerts** on the phone for series in your Library *(your own TMDB key; turn off in Settings)*
+- 🎞️ Trailer button as an icon on TV, like on the phone
+
+### ✅ Playback Extras
+- ⏭️ **Skip intro, recap and credits** – a Skip button at the right moment, with times from the free IntroDB community database *(no account, no key)*
+- 🤖 **Automatic skipping** you can turn on for intro, recap or credits
+- ▶️ **Up next** – near the end of an episode a *Next episode* card with Play; optional auto-play after a 10 s countdown, from the same add-on and source
+- 🗣️ **Preferred audio and subtitle languages** (with a second choice each), device language, and **forced subtitles**
+
+### ✅ Tracking Media
+- 📈 Connect **Simkl** with a code or a **QR code** on TV, or one tap on the phone – no password typed in the app
+- 📚 Your Simkl lists in the **Library**, its progress in **Continue watching**, and what you watch sent to Simkl
+- ⭐ Simkl and **MDBList** scores on the details page
+- 🔁 Connect once – with Sync on, the other device gets it too
+- 🏠 Local library and progress stay the default; nothing is sent until you connect
 
 ### ✅ Media Servers (DLNA / UPnP)
 - 🔍 Find the **DLNA / UPnP media servers** on your home network – a NAS, a PC, a router or MiniDLNA, Plex, Synology…
@@ -163,7 +180,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🔁 **Sync between devices** on the same Wi-Fi – playlists, guides and favourites, no account or cloud
 - 🤝 **Pair** once by confirming the same code on both screens
 - 🧩 Also syncs **add-ons, media servers and VOD catalogs** (shown, hidden, order)
-- ⏯️ **Continue watching syncs** between phone and TV, add-on titles included
+- ⏯️ **Continue watching syncs** between phone and TV, add-on titles included – removing a title removes it on the other device too, even when its link differs
 - 🎬 **No sync while a movie or episode plays** – it catches up when you stop, with one *synced* message per start and no screen refresh
 
 ### ✅ Parental Control, Backup & Languages
