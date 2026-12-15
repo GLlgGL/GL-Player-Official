@@ -95,6 +95,8 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🎨 Menus and cards in your theme's colour – or pick your own
 - 🔴 A curved red line marks the selected row in lists and menus
 - ⚡ **Adding or deleting a playlist** touches only that playlist and its guide – nothing else reloads
+- 🧠 **Light on memory** – big playlists with thousands of movies run smoothly, even on older boxes and phones
+- ⏩ **Instant reopen** on the last channel you watched
 - 🧱 **Tiles info bar** (new default) – channel, now / next with progress and the clock in three boxes
 - ◀️ **Split channel window** – channels first, press ◄ again for playlists and categories side by side
 - 🗓️ **Today's guide beside the channels** – press ► on any event for its description
@@ -133,6 +135,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🚀 **First start**: pick your language, then Live TV or Movies & Series – the app opens there every time after
 - 🎬 **Poster home** for movies and series: Continue watching, Library, **Latest releases**, Trending and Popular *(your own TMDB key)* – a movie row then a series row, with badges – then add-on catalogs, then your playlists' and servers' libraries; follows your background theme on the phone
 - 📄 **Details page** with backdrop, plot, coloured ratings *(IMDb, Rotten Tomatoes, Metacritic, Letterboxd with an MDBList key)*, actors, and a **⋯** button for *Watched* and *Library*
+- ⭐ **Ratings** from your add-ons first, then MDBList, then TMDB
 - 📺 **Series page** with seasons, episode cards and show details – **Play S3E1** starts the latest season
 - 🧩 **Add-ons** from any manifest link (or sent from your phone with a QR code) for catalogs, sources and subtitles – none installed by default; hold an add-on to move it; the sources window lists only add-ons that found something
 - 🔎 **Sources window** with every playable source; hold **Play** to pick another one
@@ -154,17 +157,20 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🏁 Finished movies and episodes leave **Continue watching** and get the ✓ on their posters
 - 🔔 **New episode alerts** on the phone for series in your Library *(your own TMDB key; turn off in Settings)*
 - 🎞️ Trailer button as an icon on TV, like on the phone
+- 📜 Catalog pages **keep loading as you scroll**
 
 ### ✅ Playback Extras
 - ⏭️ **Skip intro, recap and credits** – a Skip button at the right moment, with times from the free IntroDB community database *(no account, no key)*
 - 🤖 **Automatic skipping** you can turn on for intro, recap or credits
 - ▶️ **Up next** – near the end of an episode a *Next episode* card with Play; optional auto-play after a 10 s countdown, from the same add-on and source
 - 🗣️ **Preferred audio and subtitle languages** (with a second choice each), device language, and **forced subtitles**
+- 🔤 **One subtitle style** for the whole app, with your choice of font
 
 ### ✅ Tracking Media
-- 📈 Connect **Simkl** with a code or a **QR code** on TV, or one tap on the phone – no password typed in the app
-- 📚 Your Simkl lists in the **Library**, its progress in **Continue watching**, and what you watch sent to Simkl
-- ⭐ Simkl and **MDBList** scores on the details page
+- 📈 Connect **Trakt** or **Simkl** with a code or a **QR code** on TV, or one tap on the phone – no password typed in the app
+- 📚 Your lists in the **Library**, progress in **Continue watching**, and what you watch sent back
+- ⭐ Trakt, Simkl and **MDBList** scores on the details page
+- 🔑 One **Integrations** page for your TMDB and MDBList keys, Trakt and Simkl
 - 🔁 Connect once – with Sync on, the other device gets it too
 - 🏠 Local library and progress stay the default; nothing is sent until you connect
 
@@ -177,7 +183,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 ### ✅ Profiles & Sync
 - 👤 **Profiles** – own playlists, guides, favourites and settings for each person
 - 🔒 Lock a profile with a **4-digit PIN** · **"Who's watching?"** at start
-- 🔁 **Sync between devices** on the same Wi-Fi – playlists, guides and favourites, no account or cloud
+- 🔁 **Sync between devices** on the same Wi-Fi – playlists (local files too), guides and favourites, no account or cloud
 - 🤝 **Pair** once by confirming the same code on both screens
 - 🧩 Also syncs **add-ons, media servers and VOD catalogs** (shown, hidden, order)
 - ⏯️ **Continue watching syncs** between phone and TV, add-on titles included – removing a title removes it on the other device too, even when its link differs
