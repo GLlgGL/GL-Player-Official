@@ -183,7 +183,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 ### ✅ Profiles & Sync
 - 👤 **Profiles** – own playlists, guides, favourites and settings for each person
 - 🔒 Lock a profile with a **4-digit PIN** · **"Who's watching?"** at start
-- 🔁 **Sync between devices** on the same Wi-Fi – playlists (local files too), guides and favourites, no account or cloud
+- 🔁 **Sync between devices** on the same Wi-Fi – playlists, guides and favourites, no account or cloud
 - 🤝 **Pair** once by confirming the same code on both screens
 - 🧩 Also syncs **add-ons, media servers and VOD catalogs** (shown, hidden, order)
 - ⏯️ **Continue watching syncs** between phone and TV, add-on titles included – removing a title removes it on the other device too, even when its link differs
