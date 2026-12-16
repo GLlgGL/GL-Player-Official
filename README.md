@@ -104,6 +104,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - ✋ A small **hold hint** on the selected row (optional) – hold OK for its options
 - 🔐 **Lock a single category** and **sort channels** A–Z / Z–A right from the list
 - 🪟 **Wider playlist and category windows**, and a cleaner *channel unavailable* message
+- ⚙️ **Settings window** as Cards, Classic or Full screen
 
 ### ✅ Recording & Reminders
 - ⏺️ **Record live TV** – the channel you're watching, from the channel menu, or with the **red button**
@@ -130,6 +131,8 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 💬 New **pop-up windows** with No / Yes buttons in your theme colour
 - 🖌️ Playlist and settings cards outlined in a darker shade of your theme colour
 - ▶️ Player seek bar in your theme colour; the channel name strip shows only on live channels
+- 📌 **App shortcuts** – hold the app icon for Live TV, Movies & series, Discover or Library
+- ⚙️ Settings home as a **grouped list** or **tiles**
 
 ### ✅ Movies & Series (VOD Home)
 - 🚀 **First start**: pick your language, then Live TV or Movies & Series – the app opens there every time after
