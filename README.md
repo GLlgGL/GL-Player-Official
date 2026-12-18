@@ -239,7 +239,6 @@ IPTV Player, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stal
 
 ## 📫 Contact
 
-Developer: **Gabriel Lami**
 
 [![Email](https://img.shields.io/badge/Email-lamigab92%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lamigab92@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/NMTes8xnk)
