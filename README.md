@@ -16,6 +16,8 @@
   <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-appstore.svg"/></a>
   <br/>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
+  <br/>
+  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="https://get.microsoft.com/images/en-us%20dark.svg"/></a>
 </p>
 
 > [!NOTE]
@@ -54,6 +56,12 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🔊 Extra audio decoders: `AC-3`, `E-AC-3`, `DTS`, `MP2`
 - 🎧 **Audio passthrough** to your TV, soundbar or AV receiver over HDMI: `Dolby Atmos` (E-AC-3 JOC), `Dolby TrueHD`, `Dolby Digital` / `Digital Plus`, `DTS` / `DTS-HD` / `DTS:X` (when your box and receiver support it; keep the decoder on Auto or Hardware)
 - 🎞️ Codecs: `H.264`, `H.265 (HEVC)`, `VP9`, `AV1` *(depending on your device)*
+
+### ✅ Fast & Light – Even on Low-End Devices
+- 🧠 **Smart memory handling** – only the rows you see stay in memory; the full movie and series list is saved on the device for search, Discover and *See all*
+- 📦 **Huge playlists stay fast** – thousands of channels, movies and series load quickly and scroll smoothly
+- 📉 **Made for low-spec boxes and older phones** – a lighter picture cache, fewer guides kept in memory and low-memory handling that prevents crashes
+- ⚡ **Instant reopen** – BACK keeps the app ready behind the home screen, with no second full load of playlists and guide
 
 ### ✅ Adaptive Playback & Optimized Streaming
 - 🌐 **Adaptive Bitrate (ABR)** – quality follows your network speed
@@ -95,7 +103,6 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🎨 Menus and cards in your theme's colour – or pick your own
 - 🔴 A curved red line marks the selected row in lists and menus
 - ⚡ **Adding or deleting a playlist** touches only that playlist and its guide – nothing else reloads
-- 🧠 **Light on memory** – big playlists with thousands of movies run smoothly, even on older boxes and phones
 - ⏩ **Instant reopen** on the last channel you watched
 - 🧱 **Tiles info bar** (new default) – channel, now / next with progress and the clock in three boxes
 - ◀️ **Split channel window** – channels first, press ◄ again for playlists and categories side by side
@@ -215,7 +222,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 
 ## 📥 Download
 
-Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appstore** (Fire OS) and **Huawei AppGallery**.
+Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appstore** (Fire OS), **Huawei AppGallery** and the **Microsoft Store**.
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
@@ -223,6 +230,8 @@ Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appsto
   <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-appstore.svg"/></a>
   <br/>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
+  <br/>
+  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="https://get.microsoft.com/images/en-us%20dark.svg"/></a>
 </p>
 
 ---
