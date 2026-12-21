@@ -17,7 +17,7 @@
   <br/>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
   <br/>
-  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="https://get.microsoft.com/images/en-us%20dark.svg"/></a>
+  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/microsoft-store.svg"/></a>
 </p>
 
 > [!NOTE]
@@ -177,10 +177,10 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 🔤 **One subtitle style** for the whole app, with your choice of font
 
 ### ✅ Tracking Media
-- 📈 Connect **Trakt** or **Simkl** with a code or a **QR code** on TV, or one tap on the phone – no password typed in the app
+- 📈 Connect **Trakt**, **Simkl**, **WeTrakr**, **AniList** or **MDBList** – a code or a **QR code** on TV, or one tap on the phone; no password typed in the app
 - 📚 Your lists in the **Library**, progress in **Continue watching**, and what you watch sent back
-- ⭐ Trakt, Simkl and **MDBList** scores on the details page
-- 🔑 One **Integrations** page for your TMDB and MDBList keys, Trakt and Simkl
+- ⭐ Trakt, Simkl, AniList and **MDBList** scores on the details page
+- 🔑 One **Integrations** page for your TMDB, MDBList and OMDb keys and every tracking service
 - 🔁 Connect once – with Sync on, the other device gets it too
 - 🏠 Local library and progress stay the default; nothing is sent until you connect
 
@@ -231,7 +231,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appsto
   <br/>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
   <br/>
-  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="https://get.microsoft.com/images/en-us%20dark.svg"/></a>
+  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/microsoft-store.svg"/></a>
 </p>
 
 ---
