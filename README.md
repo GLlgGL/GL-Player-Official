@@ -1,8 +1,9 @@
-<h1 align="center">📺 GL IPTV Player – for Phone, Tablets &amp; Android TV</h1>
+<h1 align="center">📺 GL IPTV Player – for Phone, Tablets, Android TV &amp; Windows</h1>
 
 <p align="center">
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-black?logo=android&logoColor=white"/>
   <img alt="Android TV" src="https://img.shields.io/badge/Android%20TV-supported-black?logo=androidtv&logoColor=white"/>
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-supported-black?logo=windows&logoColor=white"/>
   <img alt="17 languages" src="https://img.shields.io/badge/languages-17-black"/>
   <img alt="Free" src="https://img.shields.io/badge/price-free-black"/>
   <img alt="No ads" src="https://img.shields.io/badge/ads-none-black"/>
@@ -23,7 +24,7 @@
 > [!NOTE]
 > GL IPTV Player is a **player only**. It does not include, sell or link to any channels or content. You add your own playlists from your own provider.
 
-**GL IPTV Player** is a free IPTV player for **Android phones, tablets and Android TV / Google TV / Fire OS devices**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
+**GL IPTV Player** is a free IPTV player for **Android phones, tablets, Android TV / Google TV / Fire OS devices and Windows PCs**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
 
 ---
 
@@ -222,7 +223,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 
 ## 📥 Download
 
-Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appstore** (Fire OS), **Huawei AppGallery** and the **Microsoft Store**.
+Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appstore** (Fire OS), **Huawei AppGallery** and the **Microsoft Store** (Windows).
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
