@@ -17,7 +17,7 @@
   <br/>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
   <br/>
-  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/microsoft-store-badge.svg"/></a>
+  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/ms-store.svg"/></a>
 </p>
 
 > [!NOTE]
@@ -231,7 +231,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **Amazon Appsto
   <br/>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
   <br/>
-  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/microsoft-store-badge.svg"/></a>
+  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/ms-store.svg"/></a>
 </p>
 
 ---
