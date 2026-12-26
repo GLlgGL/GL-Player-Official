@@ -15,11 +15,11 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
   <br/>
-  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/apple-app-store.svg"/></a>
+  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/app-store-badge.svg"/></a>
   <br/>
   <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/ms-store.svg"/></a>
   <br/>
-  <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-appstore.svg"/></a>
+  <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-badge.svg"/></a>
   <br/>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
 </p>
@@ -231,11 +231,11 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
   <br/>
-  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/apple-app-store.svg"/></a>
+  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/app-store-badge.svg"/></a>
   <br/>
   <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/ms-store.svg"/></a>
   <br/>
-  <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-appstore.svg"/></a>
+  <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-badge.svg"/></a>
   <br/>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
 </p>
