@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/app-store.svg"/></a>
+  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/apple-app-store.svg"/></a>
   <br/>
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
   <br/>
@@ -229,7 +229,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 Available on the **App Store** (iPhone & iPad), **Google Play** (phones, tablets & Android TV), the **Amazon Appstore** (Fire OS), **Huawei AppGallery** and the **Microsoft Store** (Windows).
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/app-store.svg"/></a>
+  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/apple-app-store.svg"/></a>
   <br/>
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
   <br/>
