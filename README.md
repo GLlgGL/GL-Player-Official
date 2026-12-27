@@ -290,10 +290,10 @@ IPTV Player, iPhone IPTV, iPad IPTV, Linux IPTV, IPTV AppImage, Samsung TV IPTV,
 
 [![Email](https://img.shields.io/badge/Email-lamigab92%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lamigab92@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/NMTes8xnk)
-[![Reddit](https://img.shields.io/badge/Reddit-Join%20Community-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/GL_IPTV_PLAYER_APP/)
+[![Reddit](https://img.shields.io/badge/Reddit-Join%20Community-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/GL_IPTV_App/)
 
 - 💬 **Discord:** [discord.gg/NMTes8xnk](https://discord.gg/NMTes8xnk)
-- 🟠 **Reddit:** [r/GL_IPTV_PLAYER_APP](https://www.reddit.com/r/GL_IPTV_PLAYER_APP/)
+- 🟠 **Reddit:** [r/GL_IPTV_App](https://www.reddit.com/r/GL_IPTV_App/)
 - 📧 **Email:** [lamigab92@gmail.com](mailto:lamigab92@gmail.com)
 
 Feedback, bug reports and feature ideas are always welcome. If you like GL Player, a review on the store helps a lot. 🙏
