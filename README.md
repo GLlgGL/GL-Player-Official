@@ -17,25 +17,17 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="19%" src="images/google-play-badge.svg"/></a>
+  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="19%" src="images/app-store.svg"/></a>
+  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="19%" src="images/ms-store.svg"/></a>
+  <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="19%" src="images/amazon-badge.svg"/></a>
+  <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="19%" src="images/appgallery.svg"/></a>
   <br/>
-  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/app-store-badge.svg"/></a>
-  <br/>
-  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/ms-store.svg"/></a>
-  <br/>
-  <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-badge.svg"/></a>
-  <br/>
-  <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
-  <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Release/GL-IPTV-Player-1.0.0-x86_64.AppImage"><img alt="Download for Linux (AppImage)" width="215" src="images/linux-badge.svg"/></a>
-  <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="215" src="images/samsung-tv.svg"/></a>
-  <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="215" src="images/lg-tv.svg"/></a>
-  <br/>
-  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for Sony TV" width="215" src="images/sony-tv.svg"/></a>
-  <br/>
-  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for TCL TV" width="215" src="images/tcl-tv.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Release/GL-IPTV-Player-1.0.0-x86_64.AppImage"><img alt="Download for Linux (AppImage)" width="19%" src="images/linux-badge.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="19%" src="images/samsung-tv.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="19%" src="images/lg-tv.svg"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for Sony TV" width="19%" src="images/sony-tv.svg"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for TCL TV" width="19%" src="images/tcl-tv.svg"/></a>
 </p>
 
 > [!NOTE]
@@ -254,25 +246,17 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
 📺 **Sony and TCL TV:** models with Google TV or Android TV. Open **Google Play** on the TV, search for *GL IPTV Player* and install it.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="19%" src="images/google-play-badge.svg"/></a>
+  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="19%" src="images/app-store.svg"/></a>
+  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="19%" src="images/ms-store.svg"/></a>
+  <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="19%" src="images/amazon-badge.svg"/></a>
+  <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="19%" src="images/appgallery.svg"/></a>
   <br/>
-  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="215" src="images/app-store-badge.svg"/></a>
-  <br/>
-  <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="215" src="images/ms-store.svg"/></a>
-  <br/>
-  <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="215" src="images/amazon-badge.svg"/></a>
-  <br/>
-  <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="215" src="images/appgallery.svg"/></a>
-  <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Release/GL-IPTV-Player-1.0.0-x86_64.AppImage"><img alt="Download for Linux (AppImage)" width="215" src="images/linux-badge.svg"/></a>
-  <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="215" src="images/samsung-tv.svg"/></a>
-  <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="215" src="images/lg-tv.svg"/></a>
-  <br/>
-  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for Sony TV" width="215" src="images/sony-tv.svg"/></a>
-  <br/>
-  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for TCL TV" width="215" src="images/tcl-tv.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Release/GL-IPTV-Player-1.0.0-x86_64.AppImage"><img alt="Download for Linux (AppImage)" width="19%" src="images/linux-badge.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="19%" src="images/samsung-tv.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="19%" src="images/lg-tv.svg"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for Sony TV" width="19%" src="images/sony-tv.svg"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for TCL TV" width="19%" src="images/tcl-tv.svg"/></a>
 </p>
 
 <sub>The feature list above describes the Android version; some features differ on iPhone, iPad, Samsung TV, LG TV, Windows and Linux.</sub>
