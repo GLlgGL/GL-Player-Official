@@ -1,4 +1,4 @@
-<h1 align="center">📺 GL IPTV Player – for Android, iPhone, iPad, Android TV, Samsung TV, LG TV, Windows &amp; Linux</h1>
+<h1 align="center">📺 GL IPTV Player – for Android, iPhone, iPad, Android TV, Samsung TV, LG TV, Sony TV, Windows &amp; Linux</h1>
 
 <p align="center">
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-black?logo=android&logoColor=white"/>
@@ -8,6 +8,7 @@
   <img alt="Linux" src="https://img.shields.io/badge/Linux-AppImage-black?logo=linux&logoColor=white"/>
   <img alt="Samsung TV, 2021 and newer" src="https://img.shields.io/badge/Samsung%20TV-2021%2B-black?logo=samsung&logoColor=white"/>
   <img alt="LG TV, webOS 22 and newer" src="https://img.shields.io/badge/LG%20TV-webOS%2022%2B-black?logo=lg&logoColor=white"/>
+  <img alt="Sony TV with Google TV or Android TV" src="https://img.shields.io/badge/Sony%20TV-Google%20TV%20%2F%20Android%20TV-black?logo=sony&logoColor=white"/>
   <img alt="17 languages" src="https://img.shields.io/badge/languages-17-black"/>
   <img alt="Free" src="https://img.shields.io/badge/price-free-black"/>
   <img alt="No ads" src="https://img.shields.io/badge/ads-none-black"/>
@@ -31,12 +32,14 @@
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="215" src="images/samsung-tv.svg"/></a>
   <br/>
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="215" src="images/lg-tv.svg"/></a>
+  <br/>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for Sony TV" width="215" src="images/sony-tv.svg"/></a>
 </p>
 
 > [!NOTE]
 > GL IPTV Player is a **player only**. It does not include, sell or link to any channels or content. You add your own playlists from your own provider.
 
-**GL IPTV Player** is a free IPTV player for **Android phones, tablets, Android TV / Google TV / Fire OS devices, iPhone, iPad, Samsung and LG TVs, Windows and Linux PCs**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
+**GL IPTV Player** is a free IPTV player for **Android phones, tablets, Android TV / Google TV / Fire OS devices, iPhone, iPad, Samsung, LG and Sony TVs, Windows and Linux PCs**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
 
 ---
 
@@ -246,6 +249,8 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
 2. On your computer, open [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop/releases/latest), add your TV and install the `.ipk` file.
 3. Press **EXTEND** in the Developer Mode app from time to time: when its time runs out, the TV removes the app.
 
+📺 **Sony TV:** models with Google TV or Android TV. Open **Google Play** on the TV, search for *GL IPTV Player* and install it.
+
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"/></a>
   <br/>
@@ -262,6 +267,8 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="215" src="images/samsung-tv.svg"/></a>
   <br/>
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="215" src="images/lg-tv.svg"/></a>
+  <br/>
+  <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for Sony TV" width="215" src="images/sony-tv.svg"/></a>
 </p>
 
 <sub>The feature list above describes the Android version; some features differ on iPhone, iPad, Samsung TV, LG TV, Windows and Linux.</sub>
@@ -270,7 +277,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
 
 ## 🔎 Keywords
 
-IPTV Player, iPhone IPTV, iPad IPTV, Linux IPTV, IPTV AppImage, Samsung TV IPTV, Tizen IPTV, LG TV IPTV, webOS IPTV, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA, IPTV Recorder, PVR, Record Live TV, TV Reminders.
+IPTV Player, iPhone IPTV, iPad IPTV, Linux IPTV, IPTV AppImage, Samsung TV IPTV, Tizen IPTV, LG TV IPTV, webOS IPTV, Sony TV IPTV, Bravia IPTV, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA, IPTV Recorder, PVR, Record Live TV, TV Reminders.
 
 ---
 
