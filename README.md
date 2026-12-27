@@ -28,9 +28,9 @@
   <br/>
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Release/GL-IPTV-Player-1.0.0-x86_64.AppImage"><img alt="Download for Linux (AppImage)" width="215" src="images/linux-badge.svg"/></a>
   <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="215" src="images/samsung-badge.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="215" src="images/samsung-tv.svg"/></a>
   <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="215" src="images/lg-badge.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="215" src="images/lg-tv.svg"/></a>
 </p>
 
 > [!NOTE]
@@ -259,9 +259,9 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
   <br/>
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Release/GL-IPTV-Player-1.0.0-x86_64.AppImage"><img alt="Download for Linux (AppImage)" width="215" src="images/linux-badge.svg"/></a>
   <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="215" src="images/samsung-badge.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-1.0.12.wgt"><img alt="Download for Samsung TV" width="215" src="images/samsung-tv.svg"/></a>
   <br/>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="215" src="images/lg-badge.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-1.0.12.ipk"><img alt="Download for LG TV" width="215" src="images/lg-tv.svg"/></a>
 </p>
 
 <sub>The feature list above describes the Android version; some features differ on iPhone, iPad, Samsung TV, LG TV, Windows and Linux.</sub>
