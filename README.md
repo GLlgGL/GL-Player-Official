@@ -25,7 +25,7 @@
   <br/>
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Linux/GL-IPTV-Player-3.3.0-x86_64.AppImage"><img alt="Download for Linux (AppImage)" width="19%" src="images/linux-badge.svg"/></a>
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-3.3.0.wgt"><img alt="Download for Samsung TV" width="19%" src="images/samsung-tv.svg"/></a>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-3.3.0.ipk"><img alt="Download for LG TV" width="19%" src="images/lg-tv.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/tag/LG"><img alt="Download for LG TV" width="19%" src="images/lg-tv.svg"/></a>
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for Sony TV" width="19%" src="images/sony-tv.svg"/></a>
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for TCL TV" width="19%" src="images/tcl-tv.svg"/></a>
 </p>
@@ -238,7 +238,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
 
 📺 **Samsung TV:** 2021 models and newer (Tizen 6.0+). Download the `.wgt` file and install it on your TV with [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung).
 
-📺 **LG TV:** 2022 models and newer (webOS 22+). Files: [4K TVs](https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-3.3.0.ipk) · [Full HD and HD TVs](https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-3.3.0-1280x720.ipk).
+📺 **LG TV:** 2022 models and newer (webOS 22+). Download from the [LG release page](https://github.com/GLlgGL/GL-Player-Official/releases/tag/LG): `GLPlayer-LG-…-1280x720.ipk` for Full HD and HD TVs, the other `.ipk` for 4K TVs.
 1. On the TV, install **Developer Mode** from the LG store, sign in with a free LG developer account and turn on *Dev Mode Status* and *Key Server* ([guide with pictures](https://www.webosbrew.org/devmode)).
 2. On your computer, open [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop/releases/latest), add your TV and install the `.ipk` file.
 3. Press **EXTEND** in the Developer Mode app from time to time: when its time runs out, the TV removes the app.
@@ -254,7 +254,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
   <br/>
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Linux/GL-IPTV-Player-3.3.0-x86_64.AppImage"><img alt="Download for Linux (AppImage)" width="19%" src="images/linux-badge.svg"/></a>
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/Samsung/GLPlayer-Samsung-3.3.0.wgt"><img alt="Download for Samsung TV" width="19%" src="images/samsung-tv.svg"/></a>
-  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/download/LG/GLPlayer-LG-3.3.0.ipk"><img alt="Download for LG TV" width="19%" src="images/lg-tv.svg"/></a>
+  <a href="https://github.com/GLlgGL/GL-Player-Official/releases/tag/LG"><img alt="Download for LG TV" width="19%" src="images/lg-tv.svg"/></a>
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for Sony TV" width="19%" src="images/sony-tv.svg"/></a>
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play for TCL TV" width="19%" src="images/tcl-tv.svg"/></a>
 </p>
