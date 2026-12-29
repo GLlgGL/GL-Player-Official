@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="19%" src="images/google-play-badge.svg"/></a>
-  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="19%" src="images/app-store.svg"/></a>
+  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="19%" src="images/app-store-badge.svg"/></a>
   <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="19%" src="images/ms-store.svg"/></a>
   <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="19%" src="images/amazon-badge.svg"/></a>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="19%" src="images/appgallery.svg"/></a>
@@ -258,7 +258,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.gl.glplayer"><img alt="Get it on Google Play" width="19%" src="images/google-play-badge.svg"/></a>
-  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="19%" src="images/app-store.svg"/></a>
+  <a href="https://apps.apple.com/app/id6851082989"><img alt="Download on the App Store" width="19%" src="images/app-store-badge.svg"/></a>
   <a href="https://apps.microsoft.com/detail/9MVM6J5N2NLJ"><img alt="Get it from Microsoft" width="19%" src="images/ms-store.svg"/></a>
   <a href="https://www.amazon.com/dp/B0HRMCFSRH"><img alt="Available on Amazon Appstore" width="19%" src="images/amazon-badge.svg"/></a>
   <a href="https://appgallery.huawei.com/#/app/C119865101"><img alt="Explore it on AppGallery" width="19%" src="images/appgallery.svg"/></a>
