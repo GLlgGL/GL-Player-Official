@@ -86,6 +86,12 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - ⟲ Replay past programmes from the guide (Xtream, Flussonic and M3U catch-up tags)
 - ⏰ Several sources per playlist, time offset, update interval and **instant guide at startup**
 
+### ✅ Sports
+- ⚽ **Sports page** – live scores, fixtures, results and league tables, using a free API *(with your own free key)*
+- 📺 See which of **your own channels** shows each match, and open it with one tap
+- 👥 **Match page** with line-ups and statistics
+- ⭐ **Follow** your favourite teams and leagues
+
 ### ✅ Playlist & Channel Management
 - ⭐ **Favourites** and favourite categories
 - 🗂️ **Category manager** – hide, reorder, sort and create your own categories
@@ -265,7 +271,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
 
 ## 🔎 Keywords
 
-IPTV Player, iPhone IPTV, iPad IPTV, Linux IPTV, IPTV AppImage, Samsung TV IPTV, Tizen IPTV, LG TV IPTV, webOS IPTV, Sony TV IPTV, Bravia IPTV, TCL TV IPTV, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA, IPTV Recorder, PVR, Record Live TV, TV Reminders.
+IPTV Player, iPhone IPTV, iPad IPTV, Linux IPTV, IPTV AppImage, Samsung TV IPTV, Tizen IPTV, LG TV IPTV, webOS IPTV, Sony TV IPTV, Bravia IPTV, TCL TV IPTV, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Live Scores, Sports TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA, IPTV Recorder, PVR, Record Live TV, TV Reminders.
 
 ---
 
