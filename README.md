@@ -1,4 +1,4 @@
-<h1 align="center">📺 GL IPTV Player – for Android, iPhone, iPad, Android TV, Samsung TV, LG TV, Sony TV, TCL TV, Windows &amp; Linux</h1>
+<h1 align="center">📺 GL IPTV Player – for Android, iPhone, iPad, Android TV, Samsung TV, LG TV, Sony TV, TCL TV, Windows &amp; Linux and Android Auto</h1>
 
 <p align="center">
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-black?logo=android&logoColor=white"/>
