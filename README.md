@@ -140,6 +140,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 - 💾 Saved as **MP4** (HLS and fMP4 streams with separate audio are joined into one file) or **TS**, in a folder you choose
 - 🗂️ Settings ▸ Other has its own **Recording**, **Reminders** and **DLNA** pages
 - 📂 **Recordings list** to play, rename or delete – a red **● REC** shows on the info bar while recording
+- ⟲ **Recordings like catch-up** – grouped by channel, marked in the TV guide and played from there
 - 🌐 Save recordings to a **network folder** (WebDAV or SMB / NAS)
 
 ### ✅ Phone Features
@@ -220,6 +221,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 
 ### ✅ Parental Control, Backup & Languages
 - 🔐 PIN lock for **channels and whole categories**
+- 🎬 **Lock VOD** – movies and series behind your PIN
 - 💾 **Backup & Restore** – full (now with add-ons, catalogs, servers, library and resume points), **playlists & EPG only**, or **add-ons, catalogs & VOD only**; with a file or your phone (QR code)
 - 🌍 **17 languages**
 
