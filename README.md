@@ -249,15 +249,7 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
 
 📺 **Samsung TV:** 2021 models and newer (Tizen 6.0+). Download the `.wgt` file from the [Samsung release page](https://github.com/GLlgGL/GL-Player-Official/releases/tag/Samsung) and install it on your TV with [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung).
 
-🚗 **Android Auto:** a separate app for your phone that shows on the car screen. Use it only while the car is parked.
-1. Download the `.apk` from the [Android Auto release page](https://github.com/GLlgGL/GL-Player-Official/releases/tag/AndroidAuto) on your phone and install it.
-2. Open **GL Player Auto** and accept the privacy policy.
-3. Tap **Show in the car** and allow installs when Android asks.
-4. Go back, tap **Show in the car** again, then tap **Update**.
-5. Open the app again and add your playlist.
-6. Connect your phone to the car and you should see **GL Player Auto** in the car's app list.
-
-Not in the list? Phone settings ▸ Android Auto ▸ Customize launcher ▸ tick **GL Player Auto**.
+🚗 **Android Auto:** a separate app for your phone that shows on the car screen. Download the `.apk` and see how to set it up on the [Android Auto release page](https://github.com/GLlgGL/GL-Player-Official/releases/tag/AndroidAuto). Watch only while parked.
 
 📺 **LG TV:** 2022 models and newer (webOS 22+). Download from the [LG release page](https://github.com/GLlgGL/GL-Player-Official/releases/tag/LG): `GLPlayer-LG-…-1280x720.ipk` for Full HD and HD TVs, the other `.ipk` for 4K TVs.
 1. On the TV, install **Developer Mode** from the LG store, sign in with a free LG developer account and turn on *Dev Mode Status* and *Key Server* ([guide with pictures](https://www.webosbrew.org/devmode)).
