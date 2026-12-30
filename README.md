@@ -1,10 +1,11 @@
-<h1 align="center">📺 GL IPTV Player – for Android, iPhone, iPad, Android TV, Samsung TV, LG TV, Sony TV, TCL TV, Windows &amp; Linux and Android Auto</h1>
+<h1 align="center">📺 GL IPTV Player – for Android, iPhone, iPad, Apple TV, Android TV, Samsung TV, LG TV, Sony TV, TCL TV, Windows &amp; Linux and Android Auto</h1>
 
 <p align="center">
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-black?logo=android&logoColor=white"/>
   <img alt="Android TV" src="https://img.shields.io/badge/Android%20TV-supported-black?logo=androidtv&logoColor=white"/>
   <img alt="Android Auto" src="https://img.shields.io/badge/Android%20Auto-supported-black?logo=androidauto&logoColor=white"/>
   <img alt="iPhone and iPad, iOS 17+" src="https://img.shields.io/badge/iPhone%20%26%20iPad-iOS%2017%2B-black?logo=apple&logoColor=white"/>
+  <img alt="Apple TV, tvOS 17+" src="https://img.shields.io/badge/Apple%20TV-tvOS%2017%2B-black?logo=appletv&logoColor=white"/>
   <img alt="Windows" src="https://img.shields.io/badge/Windows-supported-black?logo=windows&logoColor=white"/>
   <img alt="Linux" src="https://img.shields.io/badge/Linux-AppImage-black?logo=linux&logoColor=white"/>
   <img alt="Samsung TV, 2021 and newer" src="https://img.shields.io/badge/Samsung%20TV-2021%2B-black?logo=samsung&logoColor=white"/>
@@ -36,7 +37,7 @@
 > [!NOTE]
 > GL IPTV Player is a **player only**. It does not include, sell or link to any channels or content. You add your own playlists from your own provider.
 
-**GL IPTV Player** is a free IPTV player for **Android phones, tablets, Android TV / Google TV / Fire OS devices, iPhone, iPad, Samsung, LG, Sony and TCL TVs, Windows and Linux PCs**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
+**GL IPTV Player** is a free IPTV player for **Android phones, tablets, Android TV / Google TV / Fire OS devices, iPhone, iPad, Apple TV, Samsung, LG, Sony and TCL TVs, Windows and Linux PCs**. Add your own M3U, Xtream Codes or STB portal playlist and enjoy live TV with a fast TV guide, catch-up, favourites, parental control and beautiful themes – all designed to be used comfortably with a TV remote.
 
 ---
 
@@ -243,7 +244,7 @@ GL IPTV Player brings live TV, movies & series, the TV guide and all your settin
 
 ## 📥 Download
 
-Available on **Google Play** (phones, tablets & Android TV), the **App Store** (iPhone & iPad), the **Microsoft Store** (Windows), the **Amazon Appstore** (Fire OS), **Huawei AppGallery** as an **AppImage** for Linux, and as a file to install on **Samsung** (`.wgt`) and **LG** (`.ipk`) TVs.
+Available on **Google Play** (phones, tablets & Android TV), the **App Store** (iPhone, iPad & Apple TV), the **Microsoft Store** (Windows), the **Amazon Appstore** (Fire OS), **Huawei AppGallery** as an **AppImage** for Linux, and as a file to install on **Samsung** (`.wgt`) and **LG** (`.ipk`) TVs.
 
 🐧 **Linux:** 64-bit PCs with Ubuntu 22.04, Debian 12 or newer. Download the AppImage from the [Linux release page](https://github.com/GLlgGL/GL-Player-Official/releases/tag/Linux), allow it to run (*Properties ▸ Permissions*) and double-click it.
 
@@ -274,13 +275,13 @@ Available on **Google Play** (phones, tablets & Android TV), the **App Store** (
   <a href="https://github.com/GLlgGL/GL-Player-Official/releases/tag/AndroidAuto"><img alt="Download for Android Auto" width="19%" src="images/android-auto.svg"/></a>
 </p>
 
-<sub>The feature list above describes the Android version; some features differ on iPhone, iPad, Samsung TV, LG TV, Windows and Linux.</sub>
+<sub>The feature list above describes the Android version; some features differ on iPhone, iPad, Apple TV, Samsung TV, LG TV, Windows and Linux.</sub>
 
 ---
 
 ## 🔎 Keywords
 
-IPTV Player, iPhone IPTV, iPad IPTV, Linux IPTV, IPTV AppImage, Samsung TV IPTV, Tizen IPTV, LG TV IPTV, webOS IPTV, Sony TV IPTV, Bravia IPTV, TCL TV IPTV, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Live Scores, Sports TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA, IPTV Recorder, PVR, Record Live TV, TV Reminders.
+IPTV Player, iPhone IPTV, iPad IPTV, Apple TV IPTV, Linux IPTV, IPTV AppImage, Samsung TV IPTV, Tizen IPTV, LG TV IPTV, webOS IPTV, Sony TV IPTV, Bravia IPTV, TCL TV IPTV, Android TV IPTV, M3U Player, M3U8 Player, Xtream Codes Player, Stalker Portal, MAG Portal, Free IPTV Player, Live TV Player, EPG Player, XMLTV, TV Guide, Live Scores, Sports TV Guide, Catch-up TV, Timeshift, VOD Player, DRM Player, ClearKey, Widevine, HLS Player, DASH Player, Fire TV IPTV, Google TV IPTV, IPTV Box, Multiview, Parental Control, IPTV Profiles, Sync IPTV Playlists, DLNA Player, UPnP Player, NAS Media Player, MiniDLNA, IPTV Recorder, PVR, Record Live TV, TV Reminders.
 
 ---
 
