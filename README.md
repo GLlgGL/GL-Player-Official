@@ -294,7 +294,9 @@ IPTV Player, iPhone IPTV, iPad IPTV, Apple TV IPTV, Linux IPTV, IPTV AppImage, S
 
 [![Email](https://img.shields.io/badge/Email-lamigab92%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lamigab92@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/NMTes8xnk)
+[![Telegram](https://img.shields.io/badge/Telegram-Join%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+4UXhDV3Jm8wxMTY0)
 
+- <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="16" height="16" alt="Telegram"/> **Telegram:** [Join the channel](https://t.me/+4UXhDV3Jm8wxMTY0)
 - 💬 **Discord:** [discord.gg/NMTes8xnk](https://discord.gg/NMTes8xnk)
 - 📧 **Email:** [lamigab92@gmail.com](mailto:lamigab92@gmail.com)
 
